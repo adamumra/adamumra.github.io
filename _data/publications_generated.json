@@ -44,6 +44,41 @@
     "selected": true
   },
   {
+    "title": "Self-Supervised Noise2Noise-Enhanced Denoising for Continuous-Scan Air-Plasma THz Spectroscopy",
+    "authors": "Adam Umra, Oways Alsoloh, Oliver Nagy, Aydin Sezgin, Clara Saraceno",
+    "venue": "International Workshop on Smart Antennas (WSA 2026), Barcelona, Spain",
+    "year": 2026,
+    "preprint_date": "2026-08-17",
+    "status": "Accepted",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2608.16454"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/wsa70353.2026.11777964"
+      }
+    ],
+    "citation_count": 0,
+    "citation_source": "Crossref",
+    "citation_checked": "2026-11-23",
+    "date": "2026-10",
+    "publisher_url": "https://ieeexplore.ieee.org/document/11777964/",
+    "display_links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2608.16454"
+      },
+      {
+        "label": "IEEE Xplore",
+        "url": "https://ieeexplore.ieee.org/document/11777964"
+      }
+    ],
+    "sort_date": "2026-10",
+    "selected": false
+  },
+  {
     "title": "Generative Large-Array Emulation for DOA Estimation in MIMO Radar via Conditional Diffusion",
     "authors": "Adam Umra, Aya Mostafa Ahmed, Aydin Sezgin",
     "venue": "arXiv",
@@ -63,28 +98,6 @@
       }
     ],
     "sort_date": "2026-09-24",
-    "selected": false
-  },
-  {
-    "title": "Self-Supervised Noise2Noise-Enhanced Denoising for Continuous-Scan Air-Plasma THz Spectroscopy",
-    "authors": "Adam Umra, Oways Alsoloh, Oliver Nagy, Aydin Sezgin, Clara Saraceno",
-    "venue": "International Workshop on Smart Antennas (WSA 2026), Barcelona, Spain",
-    "year": 2026,
-    "preprint_date": "2026-08-17",
-    "status": "Accepted",
-    "links": [
-      {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2608.16454"
-      }
-    ],
-    "display_links": [
-      {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2608.16454"
-      }
-    ],
-    "sort_date": "2026-08-17",
     "selected": false
   },
   {
@@ -109,7 +122,7 @@
     ],
     "citation_count": 0,
     "citation_source": "Crossref",
-    "citation_checked": "2026-11-16",
+    "citation_checked": "2026-11-23",
     "date": "2026-06-02",
     "publisher_url": "https://ieeexplore.ieee.org/document/11577477/",
     "display_links": [
@@ -147,7 +160,7 @@
     ],
     "citation_count": 2,
     "citation_source": "Crossref",
-    "citation_checked": "2026-11-16",
+    "citation_checked": "2026-11-23",
     "preprint_date": "2025-11-04",
     "publisher_url": "https://link.springer.com/10.1186/s13638-026-02625-6",
     "display_links": [
@@ -185,7 +198,7 @@
     ],
     "citation_count": 0,
     "citation_source": "Crossref",
-    "citation_checked": "2026-11-16",
+    "citation_checked": "2026-11-23",
     "date": "2026-05-03",
     "publisher_url": "https://ieeexplore.ieee.org/document/11461307/",
     "display_links": [
@@ -223,7 +236,7 @@
     ],
     "citation_count": 0,
     "citation_source": "Crossref",
-    "citation_checked": "2026-11-16",
+    "citation_checked": "2026-11-23",
     "date": "2026",
     "publisher_url": "https://ieeexplore.ieee.org/document/11618429/",
     "display_links": [
@@ -283,7 +296,7 @@
     ],
     "citation_count": 3,
     "citation_source": "Crossref",
-    "citation_checked": "2026-11-16",
+    "citation_checked": "2026-11-23",
     "date": "2025-06-03",
     "publisher_url": "https://ieeexplore.ieee.org/document/11036963/",
     "display_links": [
@@ -323,9 +336,9 @@
         "url": "https://doi.org/10.1109/OJCOMS.2025.3541315"
       }
     ],
-    "citation_count": 13,
+    "citation_count": 14,
     "citation_source": "Crossref",
-    "citation_checked": "2026-11-16",
+    "citation_checked": "2026-11-23",
     "preprint_date": "2024-11-15",
     "publisher_url": "https://ieeexplore.ieee.org/document/10883649/",
     "display_links": [
@@ -367,7 +380,7 @@
     ],
     "citation_count": 4,
     "citation_source": "Crossref",
-    "citation_checked": "2026-11-16",
+    "citation_checked": "2026-11-23",
     "date": "2024-06-09",
     "publisher_url": "https://ieeexplore.ieee.org/document/10622760/",
     "display_links": [
