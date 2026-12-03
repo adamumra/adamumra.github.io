@@ -52,17 +52,17 @@
     "status": "Accepted",
     "links": [
       {
-        "label": "DOI",
-        "url": "https://doi.org/10.1109/wsa70353.2026.11777964"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2608.16454"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/wsa70353.2026.11777964"
       }
     ],
     "citation_count": 0,
     "citation_source": "Crossref",
-    "citation_checked": "2026-12-02",
+    "citation_checked": "2026-12-03",
     "date": "2026-10",
     "publisher_url": "https://ieeexplore.ieee.org/document/11777964/",
     "display_links": [
@@ -108,12 +108,12 @@
     "preprint_date": "2026-02-17",
     "links": [
       {
-        "label": "DOI",
-        "url": "https://doi.org/10.1109/eucnc/6gsummit68295.2026.11577477"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2602.15808"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/eucnc/6gsummit68295.2026.11577477"
       },
       {
         "label": "IEEE Xplore",
@@ -122,7 +122,7 @@
     ],
     "citation_count": 0,
     "citation_source": "Crossref",
-    "citation_checked": "2026-12-02",
+    "citation_checked": "2026-12-03",
     "date": "2026-06-02",
     "publisher_url": "https://ieeexplore.ieee.org/document/11577477/",
     "display_links": [
@@ -146,12 +146,12 @@
     "date": "2026-05-12",
     "links": [
       {
-        "label": "Paper",
-        "url": "https://doi.org/10.1186/s13638-026-02625-6"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2511.02672"
+      },
+      {
+        "label": "Paper",
+        "url": "https://doi.org/10.1186/s13638-026-02625-6"
       },
       {
         "label": "Journal",
@@ -160,17 +160,17 @@
     ],
     "citation_count": 2,
     "citation_source": "Crossref",
-    "citation_checked": "2026-12-02",
+    "citation_checked": "2026-12-03",
     "preprint_date": "2025-11-04",
     "publisher_url": "https://link.springer.com/10.1186/s13638-026-02625-6",
     "display_links": [
       {
-        "label": "Journal",
-        "url": "https://link.springer.com/article/10.1186/s13638-026-02625-6"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2511.02672"
+      },
+      {
+        "label": "Journal",
+        "url": "https://link.springer.com/article/10.1186/s13638-026-02625-6"
       }
     ],
     "sort_date": "2026-05-12",
@@ -184,12 +184,12 @@
     "preprint_date": "2025-09-17",
     "links": [
       {
-        "label": "DOI",
-        "url": "https://doi.org/10.1109/icassp55912.2026.11461307"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2509.14160"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/icassp55912.2026.11461307"
       },
       {
         "label": "IEEE Xplore",
@@ -198,7 +198,7 @@
     ],
     "citation_count": 0,
     "citation_source": "Crossref",
-    "citation_checked": "2026-12-02",
+    "citation_checked": "2026-12-03",
     "date": "2026-05-03",
     "publisher_url": "https://ieeexplore.ieee.org/document/11461307/",
     "display_links": [
@@ -222,12 +222,12 @@
     "preprint_date": "2026-05-16",
     "links": [
       {
-        "label": "DOI",
-        "url": "https://doi.org/10.1109/lwc.2026.3715874"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2605.17009"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/lwc.2026.3715874"
       },
       {
         "label": "DOI",
@@ -236,7 +236,7 @@
     ],
     "citation_count": 0,
     "citation_source": "Crossref",
-    "citation_checked": "2026-12-02",
+    "citation_checked": "2026-12-03",
     "date": "2026",
     "publisher_url": "https://ieeexplore.ieee.org/document/11618429/",
     "display_links": [
@@ -282,12 +282,12 @@
     "preprint_date": "2025-02-07",
     "links": [
       {
-        "label": "DOI",
-        "url": "https://doi.org/10.1109/eucnc/6gsummit63408.2025.11036963"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2502.04967"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/eucnc/6gsummit63408.2025.11036963"
       },
       {
         "label": "IEEE Xplore",
@@ -296,7 +296,7 @@
     ],
     "citation_count": 3,
     "citation_source": "Crossref",
-    "citation_checked": "2026-12-02",
+    "citation_checked": "2026-12-03",
     "date": "2025-06-03",
     "publisher_url": "https://ieeexplore.ieee.org/document/11036963/",
     "display_links": [
@@ -320,12 +320,12 @@
     "date": "2025-02-12",
     "links": [
       {
-        "label": "DOI",
-        "url": "https://doi.org/10.1109/ojcoms.2025.3541315"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2411.10524"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/ojcoms.2025.3541315"
       },
       {
         "label": "IEEE Xplore",
@@ -338,7 +338,7 @@
     ],
     "citation_count": 14,
     "citation_source": "Crossref",
-    "citation_checked": "2026-12-02",
+    "citation_checked": "2026-12-03",
     "preprint_date": "2024-11-15",
     "publisher_url": "https://ieeexplore.ieee.org/document/10883649/",
     "display_links": [
@@ -362,12 +362,12 @@
     "preprint_date": "2024-01-24",
     "links": [
       {
-        "label": "DOI",
-        "url": "https://doi.org/10.1109/icc51166.2024.10622760"
-      },
-      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2401.13743"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/icc51166.2024.10622760"
       },
       {
         "label": "IEEE Xplore",
@@ -380,7 +380,7 @@
     ],
     "citation_count": 4,
     "citation_source": "Crossref",
-    "citation_checked": "2026-12-02",
+    "citation_checked": "2026-12-03",
     "date": "2024-06-09",
     "publisher_url": "https://ieeexplore.ieee.org/document/10622760/",
     "display_links": [
