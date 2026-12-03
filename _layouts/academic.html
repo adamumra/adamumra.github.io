@@ -8,6 +8,7 @@
     {% assign asset_version = site.time | date: '%s' %}
     <script src="{{ '/assets/js/academic-theme.js' | relative_url }}?v={{ asset_version }}"></script>
     <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v={{ asset_version }}">
+    <script defer src="{{ '/assets/js/academic-navigation.js' | relative_url }}?v={{ asset_version }}"></script>
     {% if page.permalink == '/' %}
     <script defer src="{{ '/assets/js/academic-profile.js' | relative_url }}?v={{ asset_version }}"></script>
     {% endif %}
@@ -22,8 +23,12 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <nav class="site-nav" aria-label="Main navigation">
-        <ul>
-          {% unless page.url == '/' %}<li><a href="{{ '/' | relative_url }}">Home</a></li>{% endunless %}
+        <button class="nav-menu-toggle" id="nav-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav-links" hidden>
+          <span class="nav-menu-icon" aria-hidden="true"></span>
+          <span>Menu</span>
+        </button>
+        <ul id="site-nav-links">
+          <li{% if page.url == '/' %} class="mobile-home-link"{% endif %}><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a></li>
           {% for link in site.data.navigation.main %}
           <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
           {% endfor %}
