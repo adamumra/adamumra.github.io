@@ -40,42 +40,54 @@ redirect_from:
   </ul>
 </section>
 
-<section aria-labelledby="news">
-  <h2 id="news" class="section-heading">News</h2>
-  <p class="news-hint" id="news-hint">Latest updates · scroll for more ↓</p>
-  <div class="news-box" role="region" aria-labelledby="news" aria-describedby="news-hint" tabindex="0">
-  <ul class="news-list">
-    {% assign news = site.data.news | sort: "date" | reverse %}
-    {% for item in news %}
-    <li><time datetime="{{ item.date }}">{{ item.label }}</time><span>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
-    {% endfor %}
-  </ul>
+<section class="scroll-panel" aria-labelledby="news">
+  <header class="scroll-panel-header">
+    <div class="scroll-panel-title">
+      <h2 id="news">News</h2>
+      <p class="scroll-panel-hint" id="news-hint">Scroll for more news <span aria-hidden="true">↓</span></p>
+    </div>
+  </header>
+  <div class="scroll-panel-viewport">
+    <div class="news-box" role="region" aria-labelledby="news" aria-describedby="news-hint" tabindex="0">
+      <ul class="news-list">
+        {% assign news = site.data.news | sort: "date" | reverse %}
+        {% for item in news %}
+        <li><time datetime="{{ item.date }}">{{ item.label }}</time><span>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
   </div>
 </section>
 
-<section aria-labelledby="publications">
-  <h2 id="publications" class="section-heading">Publications</h2>
-  <p class="section-intro">See all publications on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.</p>
+<section class="scroll-panel" aria-labelledby="publications">
+  <header class="scroll-panel-header">
+    <div class="scroll-panel-title">
+      <h2 id="publications">Publications</h2>
+      <p class="scroll-panel-hint" id="publications-hint">Scroll for more publications <span aria-hidden="true">↓</span></p>
+    </div>
+    <p class="section-intro">See all publications on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.</p>
+  </header>
   {% assign publications = site.data.publications_generated | sort: 'sort_date' | reverse %}
-  <p class="publications-hint" id="publications-hint">Newest first · scroll for more ↓</p>
-  <div class="publications-box" role="region" aria-labelledby="publications" aria-describedby="publications-hint" tabindex="0">
-  <ol class="publication-list">
-    {% for paper in publications %}
-    <li class="publication">
-      <h3>{{ paper.title | escape }}</h3>
-      <p class="publication-authors">{{ paper.authors | escape | replace: 'Adam Umra', '<strong>Adam Umra</strong>' }}</p>
-      <p class="publication-venue"><em>{{ paper.venue | escape }}</em>{% if paper.status %} <span class="publication-status publication-status--{{ paper.status | slugify }}">{{ paper.status }}</span>{% endif %}</p>
-      <ul class="publication-links" aria-label="Links for {{ paper.title | escape }}">
-        {% assign reading_links = paper.display_links | default: paper.links %}
-        {% for link in reading_links %}
-        {% unless link.url contains 'doi.org/' %}
-        <li><a href="{{ link.url | escape }}">{{ link.label }}</a></li>
-        {% endunless %}
+  <div class="scroll-panel-viewport">
+    <div class="publications-box" role="region" aria-labelledby="publications" aria-describedby="publications-hint" tabindex="0">
+      <ol class="publication-list">
+        {% for paper in publications %}
+        <li class="publication">
+          <h3>{{ paper.title | escape }}</h3>
+          <p class="publication-authors">{{ paper.authors | escape | replace: 'Adam Umra', '<strong>Adam Umra</strong>' }}</p>
+          <p class="publication-venue"><em>{{ paper.venue | escape }}</em>{% if paper.status %} <span class="publication-status publication-status--{{ paper.status | slugify }}">{{ paper.status }}</span>{% endif %}</p>
+          <ul class="publication-links" aria-label="Links for {{ paper.title | escape }}">
+            {% assign reading_links = paper.display_links | default: paper.links %}
+            {% for link in reading_links %}
+            {% unless link.url contains 'doi.org/' %}
+            <li><a href="{{ link.url | escape }}">{{ link.label }}</a></li>
+            {% endunless %}
+            {% endfor %}
+          </ul>
+        </li>
         {% endfor %}
-      </ul>
-    </li>
-    {% endfor %}
-  </ol>
+      </ol>
+    </div>
   </div>
 </section>
 
